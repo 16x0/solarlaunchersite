@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLAR — Next-Generation Minecraft Launcher</title>
+  <meta name="description" content="Experience lightning-fast startup, integrated Modrinth catalog, automatic OpenJDK provisioning, and high-definition skin rendering with SOLAR Launcher.">
+  <meta name="keywords" content="Minecraft, Launcher, Solar Launcher, Modrinth, Fabric, OpenJDK, Java, Modpack Installer">
+  
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="SOLAR — Next-Generation Minecraft Launcher">
+  <meta property="og:description" content="Fast, lightweight, beautiful. Native .NET 10 Minecraft launcher with 1-click modpack installer.">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- Google Fonts: Inter, Outfit, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Atmospheric Space Background Canvas -->
+  <canvas id="space-canvas"></canvas>
+
+  <!-- Top Navigation -->
+  <header class="navbar-wrapper">
+    <div class="container navbar">
+      <a href="#" class="nav-logo">
+        <span class="logo-text">SOLAR</span>
+        <span class="version-badge">v2.5</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#comparison" class="nav-link">Comparison</a>
+        <a href="#installation" class="nav-link">Quick Start</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-nav">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+          </svg>
+          <span>Download</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>SOLAR 2.5 STABLE RELEASE</span>
+        </div>
+
+        <h1 class="hero-title">
+          The Next-Generation <br>
+          <span class="text-gradient">Minecraft Launcher.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Engineered for extreme performance and visual elegance. Instant cold startup, automatic OpenJDK runtime provisioning, native Modrinth ecosystem, and high-definition studio skin engine.
+        </p>
+
+        <!-- Download CTA Card -->
+        <div class="download-cta" id="download">
+          <a href="SolarSetup.exe" class="btn btn-primary btn-large" id="main-download-btn" download>
+            <div class="btn-icon">
+              <!-- Windows Logo -->
+              <svg width="22" height="22" viewBox="0 0 88 88" fill="currentColor">
+                <path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 75.48.016 45.728zm4.326-39.027L87.914 0v41.527l-47.918.375zm47.929 41.74v41.656l-47.929-6.735-.011-34.695z"/>
+              </svg>
+            </div>
+            <div class="btn-text-group">
+              <span class="btn-label">DOWNLOAD FOR WINDOWS</span>
+              <span class="btn-subtext" id="os-subtext">Windows 10 / 11 (64-bit) • SolarSetup.exe</span>
+            </div>
+          </a>
+
+          <div class="download-meta">
+            <span class="meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Verified Safe & Sandboxed
+            </span>
+            <span class="meta-separator">•</span>
+            <span class="meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Zero Bloatware
+            </span>
+            <span class="meta-separator">•</span>
+            <span class="meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Standalone .NET 10
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ENGINEERING HIGHLIGHTS</span>
+          <h2 class="section-title">Built Without Compromise.</h2>
+          <p class="section-subtitle">A native, modern architecture that delivers maximum speed, stability, and control.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Lightning Cold Start</h3>
+            <p class="feature-desc">Sub-second launcher boot time with .NET 10 Ahead-Of-Time optimization and parallel multi-threaded asset streaming.</p>
+            <div class="feature-metric">&lt; 0.8s Launch Speed</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                <line x1="6" y1="1" x2="6" y2="4"></line>
+                <line x1="10" y1="1" x2="10" y2="4"></line>
+                <line x1="14" y1="1" x2="14" y2="4"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Smart Java OpenJDK</h3>
+            <p class="feature-desc">Zero manual configuration. Automatically resolves, provisions, and switches between OpenJDK 8, 17, and 21 per Minecraft release.</p>
+            <div class="feature-metric">Auto-Resolved Runtimes</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Native Modrinth Catalog</h3>
+            <p class="feature-desc">Discover and install millions of modpacks, Fabric mods, shaders, and texture packs directly within the client in 1 click.</p>
+            <div class="feature-metric">Direct 1-Click Installs</div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 class="feature-title">Studio Skin Engine</h3>
+            <p class="feature-desc">Supports high-definition 1024x512 skins with instant PNG header parsing, 2D body layering, and dynamic multi-layer player avatars.</p>
+            <div class="feature-metric">Up to 1024x512 HD</div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Sandboxed & Hardened</h3>
+            <p class="feature-desc">Strict canonical path traversal verification and Zip-Slip protection during archive extraction for total system security.</p>
+            <div class="feature-metric">Path-Safe Verification</div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Live Hardware Telemetry</h3>
+            <p class="feature-desc">Non-blocking CPU load monitoring, dynamic RAM heap controller with exact JVM flags (-Xmx / -Xms), and system tray minification.</p>
+            <div class="feature-metric">Real-Time Polling</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Matrix -->
+    <section class="section comparison-section" id="comparison">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PERFORMANCE COMPARISON</span>
+          <h2 class="section-title">Why Gamers Choose SOLAR</h2>
+          <p class="section-subtitle">See how SOLAR compares against bulky legacy launchers.</p>
+        </div>
+
+        <div class="table-container">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature / Capability</th>
+                <th class="highlight-col">SOLAR Launcher</th>
+                <th>Standard Launchers</th>
+                <th>Heavy Web-Based Clients</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cold Startup Time</td>
+                <td class="highlight-col check"><strong>&lt; 0.8 seconds</strong></td>
+                <td>3.5 - 6.0 seconds</td>
+                <td>6.0 - 12.0 seconds (Electron)</td>
+              </tr>
+              <tr>
+                <td>RAM Consumption (Idle)</td>
+                <td class="highlight-col check"><strong>~45 MB</strong></td>
+                <td>~180 MB</td>
+                <td>350 - 600 MB</td>
+              </tr>
+              <tr>
+                <td>Automatic Java 8/17/21 Provisioning</td>
+                <td class="highlight-col check">✔ Seamless Auto</td>
+                <td>❌ Manual download</td>
+                <td>✔ Bundled (Heavy)</td>
+              </tr>
+              <tr>
+                <td>Modrinth Modpack 1-Click Engine</td>
+                <td class="highlight-col check">✔ Native Built-in</td>
+                <td>❌ Not supported</td>
+                <td>❌ Limited</td>
+              </tr>
+              <tr>
+                <td>HD Skin Studio (up to 1024x512)</td>
+                <td class="highlight-col check">✔ Multi-Layer HD</td>
+                <td>❌ 64x64 only</td>
+                <td>❌ Web only</td>
+              </tr>
+              <tr>
+                <td>Telemetry & Ads Tracking</td>
+                <td class="highlight-col check"><strong>Zero Tracking</strong></td>
+                <td>Telemetry Enabled</td>
+                <td>Heavy Ad Bundles</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start Installation Guide -->
+    <section class="section" id="installation">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SIMPLE SETUP</span>
+          <h2 class="section-title">Get Started in 3 Easy Steps</h2>
+          <p class="section-subtitle">No complicated prerequisites or environment setups required.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Download Installer</h3>
+            <p class="step-desc">Grab the lightweight <code>SolarSetup.exe</code> installer for Windows with a single click.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3 class="step-title">One-Click Setup</h3>
+            <p class="step-desc">Run the setup. It will automatically deploy to your user profile and place shortcuts on your desktop.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Launch & Play</h3>
+            <p class="step-desc">Select your desired Minecraft release or install any Modrinth pack, and hit <strong>PLAY</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">QUESTIONS & ANSWERS</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do I need to install Java manually before playing?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No! SOLAR features intelligent runtime management. When you launch a version (like 1.8.9 requiring Java 8 or 1.21 requiring Java 21), SOLAR automatically downloads and configures the exact portable OpenJDK version needed.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is SOLAR compatible with Fabric and Forge?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Fabric Loader is built directly into instance creation, and the Modrinth browser lets you download Fabric modpacks, individual mods, shaders, and resource packs with one click.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Where are instances and game files stored?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>By default, all game files and isolated instances are stored safely inside <code>%APPDATA%\Solar\instances</code>. You can also customize your default directory in Settings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section cta-section">
+      <div class="container text-center">
+        <h2 class="cta-title">Ready to Experience SOLAR?</h2>
+        <p class="cta-subtitle">Download the installer today and upgrade your Minecraft experience.</p>
+        <a href="SolarSetup.exe" class="btn btn-primary btn-large" download>
+          <div class="btn-icon">
+            <svg width="22" height="22" viewBox="0 0 88 88" fill="currentColor">
+              <path d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 75.48.016 45.728zm4.326-39.027L87.914 0v41.527l-47.918.375zm47.929 41.74v41.656l-47.929-6.735-.011-34.695z"/>
+            </svg>
+          </div>
+          <div class="btn-text-group">
+            <span class="btn-label">GET SOLAR LAUNCHER</span>
+            <span class="btn-subtext">Free • Windows 10 / 11 64-bit</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-text">SOLAR</span>
+        </div>
+        <p class="footer-desc">High-performance Minecraft client platform. Designed for creators, modders, and speedrunners.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="#features">Features</a>
+          <a href="#comparison">Comparison</a>
+          <a href="#installation">Installation</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem</h4>
+          <a href="https://modrinth.com" target="_blank" rel="noopener">Modrinth Catalog</a>
+          <a href="https://fabricmc.net" target="_blank" rel="noopener">Fabric Project</a>
+          <a href="https://adoptium.net" target="_blank" rel="noopener">Eclipse Adoptium</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <span>Not affiliated with Mojang Studios or Microsoft.</span>
+          <span>Minecraft is a trademark of Mojang AB.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        <span>© 2026 SOLAR Launcher. All rights reserved.</span>
+        <span class="meta-separator">•</span>
+        <span class="footer-dev">Dev by 1btw</span>
+      </div>
+      <div class="system-tag">ENGINE: .NET 10.0 WPF (x64)</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
